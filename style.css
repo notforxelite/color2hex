@@ -11,10 +11,34 @@ h1{
 }
 
 #preview{
-	width:100%;
+	width:40%;
 	height:8em;
 	background-color:#ff0000;
 	border:0.1em solid #555;
-	margin:1em 0;
+	margin:1em auto;
 	border-radius:0.3em;
+}
+
+button{
+	padding:0.8em 1.3em;
+	background:#6666ff;
+	border-radius:1.5em;
+	border:0.3em solid #555;
+	transition:all 0.3s;
+	font:inherit;
+	color:#fff;
+	font-size:1em;
+}
+
+button:hover{
+	padding:1.2em 1.8em;
+	background:#4444dd;
+	border:0.2em solid #eee;
+}
+
+#hex{
+	font-family:sans-serif;
+	padding: 1.5em;
+	font-size: 2em;
+	margin:1em auto;
 }

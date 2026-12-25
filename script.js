@@ -19,3 +19,15 @@ green.addEventListener("input", update);
 blue.addEventListener("input", update);
 
 update();
+
+const copy = document.getElementById("copy");
+
+copy.addEventListener("click", function () {
+	  navigator.clipboard.writeText(hex.textContent);
+	  copy.textContent = "Copied";
+	  setTimeout(function () {
+		      copy.textContent = "Copy";
+		    }, 1000);
+});
+
+
