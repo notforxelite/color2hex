@@ -37,7 +37,7 @@ termux getting killed in background whenever i test the website in localhost:800
 https://notforxelite.github.io/color2hex/
 
 # Images
-![screenshot](screenshot.png)
+![screenshot](sscreenshot.png)
 
 # Thank you
 
